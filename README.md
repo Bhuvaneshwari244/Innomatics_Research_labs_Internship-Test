@@ -45,6 +45,8 @@ The analysis is based on three simulated data files:
 
    <img width="1899" height="868" alt="image" src="https://github.com/user-attachments/assets/a1beb5d2-1ff7-4e8e-b5de-b35deb1e1919" />
 
+  Linkedin Post: https://www.linkedin.com/posts/bhuvaneshwari-rebba-650800280_datascience-python-dataanalytics-activity-7423271879836278784-srdT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAER2Y5wBFQn-3KxbyzrMce3aWEi7zP3K_os
+
 
 ## 👤 Author
 *Bhuvaneshwari Rebba*
