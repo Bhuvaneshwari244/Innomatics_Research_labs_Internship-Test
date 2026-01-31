@@ -48,3 +48,4 @@ The analysis is based on three simulated data files:
 
 ## 👤 Author
 *Bhuvaneshwari Rebba*
+bhuvaneshwaritsms010@gmail.com
